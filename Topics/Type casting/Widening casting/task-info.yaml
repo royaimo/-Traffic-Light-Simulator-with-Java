@@ -1,0 +1,22 @@
+type: sorting
+options:
+  - short
+  - long
+  - byte
+  - int
+  - float
+  - double
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/2310#comment
+status: Solved
+record: -1
+ordering:
+  - 0
+  - 1
+  - 2
+  - 3
+  - 4
+  - 5

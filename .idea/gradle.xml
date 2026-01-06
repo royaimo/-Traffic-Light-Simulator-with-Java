@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GradleMigrationSettings" migrationVersion="1" />
+  <component name="GradleSettings">
+    <option name="linkedExternalProjectsSettings">
+      <GradleProjectSettings>
+        <option name="delegatedBuild" value="false" />
+        <option name="distributionType" value="WRAPPED" />
+        <option name="externalProjectPath" value="$PROJECT_DIR$" />
+        <option name="gradleJvm" value="jbr-21" />
+        <option name="modules">
+          <set>
+            <option value="$PROJECT_DIR$" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Abs method" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Call me awesome" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Calling methods" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Calling myMethod  Store the Result" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Invoking Methods with Type Casting" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Method invocation" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Product and rounded average of two integers" />
+            <option value="$PROJECT_DIR$/Topics/Calling methods/Transforming whispers into mighty roars" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Custom threads" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Message notifier as a thread" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Multiple threads" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Numbers filter" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Starting runnables" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Starting threads" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Statements" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Statements about starting threads" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/String processor" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/The order of lines" />
+            <option value="$PROJECT_DIR$/Topics/Custom threads/Writing a thread for printing numbers" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Area of a circle" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Declaring functionality with interfaces" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Developing an animal sound system for a zoo" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Implementing an interface" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Polymorphic area calculator for shapes" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Statements" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/Talking with your pets" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/What are we implementing now" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/What can an interface have" />
+            <option value="$PROJECT_DIR$/Topics/Declaring functionality with interfaces/What does an interface define" />
+            <option value="$PROJECT_DIR$/Topics/For loop/For loop" />
+            <option value="$PROJECT_DIR$/Topics/For loop/Generate an inverted pyramid from asterisks" />
+            <option value="$PROJECT_DIR$/Topics/For loop/Making twins" />
+            <option value="$PROJECT_DIR$/Topics/For loop/Maximum element divisible by four" />
+            <option value="$PROJECT_DIR$/Topics/For loop/Numbers divisible by six" />
+            <option value="$PROJECT_DIR$/Topics/For loop/Statements" />
+            <option value="$PROJECT_DIR$/Topics/For loop/The ancient mystery of factorials" />
+            <option value="$PROJECT_DIR$/Topics/For loop/The count of numbers divisible by N" />
+            <option value="$PROJECT_DIR$/Topics/For loop/The product of numbers from a to b" />
+            <option value="$PROJECT_DIR$/Topics/For loop/The sum of integers from a to b" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Correct the program" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Declaring generic classes" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Declaring generic classes - 2" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Implementing a type-safe Box class and retrieving values" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Introduction to generic programming" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Pastry packing optimization" />
+            <option value="$PROJECT_DIR$/Topics/Introduction to generic programming/Type parameter inside a class body" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Apply function to all elements" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Creating a closure" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Expressions" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Higher-order functions" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Lambda expressions" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Max of two integers" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Parts of code" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Production of all numbers in the range" />
+            <option value="$PROJECT_DIR$/Topics/Lambda expressions/Statements" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Adventure game" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Converting numerical values into words" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Creating a weekday converter for calendar app" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Decoding traffic signal colors from input codes" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Direction" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Floor-space of the room" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Harry Potter" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Removing breaks" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Rewriting code using switch" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Shape" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Statements" />
+            <option value="$PROJECT_DIR$/Topics/Multiple conditions  switch (1)/Theory" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Categorize integer as positive, negative, or zero" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Check if a given number is equal to 10" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Correct general syntax" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Cracking the discount code conundrum" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Determining if an integer is odd or even" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Double ternary operator" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Find the maximum of two numbers" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Given two variables" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/One-line condition with ternary operator" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Paycheck face-off  Who's the breadwinner" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/The max of the longs" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/What does the double ternary operator do" />
+            <option value="$PROJECT_DIR$/Topics/One-line condition with ternary operator/Write a ternary operator" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/Calculate the number of distinct characters" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/Join" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/Summing with threads" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/The order of lines" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/Thread management" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/VeganPizza" />
+            <option value="$PROJECT_DIR$/Topics/Thread management/Workers in programs" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/Counting threads" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/Getting a current thread" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/Getting current thread info" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/Is thread daemon" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/The implementation of threads" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/Thread name" />
+            <option value="$PROJECT_DIR$/Topics/Threads as objects/Threads as objects" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/A condition" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Casting double to other types" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Casting long to byte with intermediate int" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Converting and printing double values as integers" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Penny for your euros" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Possible implicit castings" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Rounding down a halved float value to an integer" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Type casting" />
+            <option value="$PROJECT_DIR$/Topics/Type casting/Widening casting" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Autoboxing int" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Converting an integer object to a string" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Identify a possible exception" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Initializing long value" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/NPE, zero or null" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Only true or false" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Result of the code" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Transitioning between integer forms and displaying values" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Wrapper classes for char and int" />
+            <option value="$PROJECT_DIR$/Topics/Wrapping classes. Boxing/Wrapping classes. Boxing" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task/build/classes/java" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task/build/generated/sources/annotationProcessor/java" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task/build/generated/sources/headers/java" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task/build/reports/tests" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task/build/test-results" />
+            <option value="$PROJECT_DIR$/Traffic Light Simulator with Java/task/build/tmp" />
+            <option value="$PROJECT_DIR$/util" />
+          </set>
+        </option>
+      </GradleProjectSettings>
+    </option>
+  </component>
+</project>

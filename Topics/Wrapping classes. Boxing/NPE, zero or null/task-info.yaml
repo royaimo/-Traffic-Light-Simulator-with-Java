@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: The variable <b>result</b> equals 0
+  - text: The variable <b>result</b> is <b>null</b>
+  - text: It throws <b>ArithmeticException</b>
+  - text: It throws <b>NPE</b>
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/6970#comment
+status: Solved
+record: -1
+custom_name: "NPE, zero or null?"
+local_check: false

@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: A lambda expression always has parameters.
+  - text: "If a lambda expression has only one parameter, parentheses () are not mandatory."
+  - text: A lambda expression can contain multiple statements within the body.
+  - text: A lambda expression should always return a value.
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/2359#comment
+status: Solved
+record: -1
+local_check: false

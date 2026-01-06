@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: false
+options:
+  - text: exactly one
+  - text: from one to number of processor cores
+  - text: exactly number of processor cores
+  - text: at least one
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/13219#comment
+status: Solved
+record: -1
+local_check: false

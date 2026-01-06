@@ -1,0 +1,15 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: "x == y ? x : y;"
+  - text: "x &lt;= 10 ? x : y;"
+  - text: "x &gt; y ? x : y;"
+  - text: "x &lt; y ? x : y;"
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/3276#comment
+status: Solved
+record: -1
+local_check: false

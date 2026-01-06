@@ -1,0 +1,9 @@
+type: edu
+files:
+  - name: src/traffic/Main.java
+    visible: true
+  - name: test/GlobalTests.java
+    visible: false
+  - name: test/SystemOutput.java
+    visible: false
+feedback_link: https://hyperskill.org/projects/288/stages/1504/implement#comment

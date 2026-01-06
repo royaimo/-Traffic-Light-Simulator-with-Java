@@ -1,0 +1,7 @@
+content:
+  - Type casting
+  - Rounding down a halved float value to an integer
+  - Penny for your euros
+  - Casting double to other types
+  - Converting and printing double values as integers
+  - Casting long to byte with intermediate int

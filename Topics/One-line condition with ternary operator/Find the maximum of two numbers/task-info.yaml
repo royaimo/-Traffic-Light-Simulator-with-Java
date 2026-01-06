@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: "int max = a &gt; b !? a : b;"
+  - text: "int max = a &lt; b ? b : a;"
+  - text: "int max = a &gt; b ? b : a;"
+  - text: "int max = a : b ? a &gt; b;"
+  - text: "int max = a &gt; b ? a : b;"
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/3270#comment
+status: Solved
+record: -1
+local_check: false

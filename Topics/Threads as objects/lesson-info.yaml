@@ -1,0 +1,5 @@
+content:
+  - Threads as objects
+  - Thread name
+  - Is thread daemon
+  - Getting current thread info

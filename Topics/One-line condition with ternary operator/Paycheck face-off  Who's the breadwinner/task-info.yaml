@@ -1,0 +1,6 @@
+type: unsupported
+custom_name: "Paycheck face-off: Who's the breadwinner?"
+files:
+  - name: src/Task.java
+    visible: true
+feedback_link: https://hyperskill.org/learn/step/49127#comment

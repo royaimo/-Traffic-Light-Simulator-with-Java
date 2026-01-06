@@ -1,0 +1,5 @@
+type: edu
+files:
+  - name: src/traffic/Main.java
+    visible: true
+feedback_link: https://hyperskill.org/projects/288/stages/1500/implement#comment

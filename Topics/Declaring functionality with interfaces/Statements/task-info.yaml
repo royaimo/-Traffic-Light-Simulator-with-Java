@@ -1,0 +1,16 @@
+type: choice
+is_multiple_choice: true
+options:
+  - text: A class can implement multiple interfaces.
+  - text: A class that implements an interface must implement default and static methods
+      declared in the interface.
+  - text: "An interface can contain abstract, default and static methods."
+  - text: It's possible to create an instance of an interface.
+files:
+  - name: src/Task.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/learn/step/2119#comment
+status: Solved
+record: -1
+local_check: false
